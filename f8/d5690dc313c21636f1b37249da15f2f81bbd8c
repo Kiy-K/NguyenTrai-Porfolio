@@ -1,0 +1,19 @@
+bun.lock
+  s_b47210d89e1ad1::t_e0e89edcefd83f 629,1347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f8d5690dc313c21636f1b37249da15f2f81bbd8c",
+  "prompts": {},
+  "sessions": {
+    "s_b47210d89e1ad1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23bbc-17b8-7615-a370-d82514be4f17",
+        "model": "auto"
+      },
+      "human_author": "Kiy-K <tannguyenkhoitruong@gmail.com>"
+    }
+  }
+}
