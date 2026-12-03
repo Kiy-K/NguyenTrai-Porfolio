@@ -1,0 +1,23 @@
+next-env.d.ts
+  s_b47210d89e1ad1::t_77ca404c4f4219 4
+package.json
+  s_b47210d89e1ad1::t_48c6003c8d06ce 33
+bun.lock
+  s_b47210d89e1ad1::t_04769cda0b69c2 25,209,211,213,215,217,219,221,223,225,227,229,231,233,235,237,239,241,243,245,247,249,251,253,255,257,259,293,295,297,299,301,303,305,307-331,385,1057,1203,1415,1423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c684c7db01cfbdb3af1f179e938a186c7ab706a7",
+  "prompts": {},
+  "sessions": {
+    "s_b47210d89e1ad1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23bbc-17b8-7615-a370-d82514be4f17",
+        "model": "auto"
+      },
+      "human_author": "Kiy-K <tannguyenkhoitruong@gmail.com>"
+    }
+  }
+}
